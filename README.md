@@ -83,7 +83,7 @@ Every hero has an origin experiment. Mine is **InferGrid**, a production-grade d
 </td>
 <td width="50%" valign="top">
 
-#### 🌊 Clickstream Lake *(in progress)*
+#### 🌊 Clickstream Lake
 **Serverless AWS data lake** for simulated e-commerce events: S3 tiered storage, Glue ETL to partitioned Parquet, Athena analytics, QuickSight dashboards, with cost guardrails and IaC via CDK.
 
 `S3` `Glue` `Athena` `QuickSight` `CDK`

@@ -22,7 +22,7 @@
 
 I was bitten by backend engineering somewhere around a computer science degree (AI emphasis) at the University of Georgia, and I never quite recovered. Most of my work lives where fast, reliable systems meet an ML-aware layer swinging on top.
 
-The unglamorous parts are half the appeal: chasing a flaky service through a stack trace at midnight, writing a Terraform module boring enough that nobody has to think about it again, catching a timezone bug before it catches me. If a system is observable, reproducible, and operable by someone who is not me, that is the kind of web I want to build.
+The unglamorous parts are half the appeal: chasing a really flaky service through a stack trace at midnight, writing a Terraform module boring enough that nobody has to think about it again, catching a timezone bug before it catches me. If a system is observable, reproducible, and operable by someone who is not me, that is the kind of web I want to build.
 
 ---
 
